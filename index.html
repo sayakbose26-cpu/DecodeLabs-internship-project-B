@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODYSSEY — The Legendary Return of Odysseus</title>
+    <meta name="description"
+        content="An interactive ancient Greek epic following Odysseus, King of Ithaca, on his ten-year voyage across the Mediterranean home from the Trojan War.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar-header">
+        <div class="container navbar-container">
+            <a href="#hero" class="brand-logo" aria-label="Odyssey Home">
+                <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 3L2 10L16 17L30 10L16 3Z" stroke="#C9A45C" stroke-width="2" stroke-linejoin="round" />
+                    <path d="M6 14V22C6 22 11 26 16 26C21 26 26 22 26 22V14" stroke="#C9A45C" stroke-width="2"
+                        stroke-linecap="round" />
+                    <circle cx="16" cy="17" r="3" fill="#A9823D" />
+                </svg>
+                <span class="logo-text">ODYSSEY</span>
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation">
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#hero" class="nav-link">HOME</a></li>
+                    <li class="nav-item"><a href="#journey" class="nav-link">THE JOURNEY</a></li>
+                    <li class="nav-item"><a href="#trials" class="nav-link">THE TRIALS</a></li>
+                    <li class="nav-item"><a href="#odysseus" class="nav-link">THE CREW</a></li>
+                    <li class="nav-item"><a href="#ithaca" class="nav-link">ITHACA</a></li>
+                </ul>
+                <div class="mobile-cta-wrapper">
+                    <a href="#map" class="btn btn-gold btn-nav-mobile">BEGIN THE JOURNEY</a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#map" class="btn btn-gold btn-nav-desktop">BEGIN THE JOURNEY</a>
+                <label for="nav-toggle" class="hamburger-toggle" aria-label="Toggle navigation menu">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="eyebrow-badge">
+                        <span class="badge-line"></span>
+                        <span class="badge-text">THE LEGEND OF THE RETURN</span>
+                        <span class="badge-line"></span>
+                    </div>
+                    <h1 class="hero-title">THE ODYSSEY</h1>
+                    <h2 class="hero-subtitle">THE LONG ROAD HOME</h2>
+                    <p class="hero-description">
+                        After the fall of Troy, Odysseus sets sail for Ithaca. What begins as a journey home becomes a
+                        ten-year battle against gods, monsters, storms and fate.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#map" class="btn btn-gold">
+                            FOLLOW HIS JOURNEY
+                            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <a href="#ithaca" class="btn btn-outline">
+                            DISCOVER ITHACA
+                        </a>
+                    </div>
+
+                    <a href="#troy" class="scroll-indicator" aria-label="Scroll down to begin">
+                        <span class="scroll-text">SCROLL TO SAIL</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 5v14M5 12l7 7 7-7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="troy-section" id="troy">
+            <div class="container">
+                <div class="troy-grid">
+                    <div class="troy-content">
+                        <div class="section-label">
+                            <span class="label-line"></span>
+                            THE WAR IS OVER
+                        </div>
+                        <h2 class="section-heading">THE WAR IS OVER.<br><span class="gold-text">THE JOURNEY
+                                BEGINS.</span></h2>
+                        <p class="section-paragraph">
+                            For ten grueling years, the Greek alliance waged war outside the walls of Troy. Through
+                            Odysseus' cunning craft of the Wooden Horse, Troy fell at last. But victorious warriors do
+                            not always receive a peaceful voyage. Poseidon's wrath and ancient sea spirits lie in wait
+                            between Troy and the shores of home.
+                        </p>
+
+                        <div class="troy-meta-grid">
+                            <div class="troy-meta-item">
+                                <span class="meta-val">10 YEARS</span>
+                                <span class="meta-lbl">OF WAR</span>
+                            </div>
+                            <div class="troy-meta-item">
+                                <span class="meta-val">1 KING</span>
+                                <span class="meta-lbl">ODYSSEUS</span>
+                            </div>
+                            <div class="troy-meta-item">
+                                <span class="meta-val">1 DESTINATION</span>
+                                <span class="meta-lbl">ITHACA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="troy-visual">
+                        <div class="visual-frame">
+                            <div class="visual-glow"></div>
+                            <svg class="ship-silhouette-svg" viewBox="0 0 400 300" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 250 Q200 230 400 250 L400 300 L0 300 Z" fill="#0B3440" opacity="0.6" />
+                                <path d="M30 240 Q200 220 370 240 L390 270 Q200 250 10 270 Z" fill="#07141A" />
+                                <path d="M200 70 L200 240 M200 80 L300 150 L200 200 Z" stroke="#C9A45C"
+                                    stroke-width="2.5" fill="rgba(201, 164, 92, 0.1)" />
+                                <circle cx="320" cy="60" r="30" fill="#E8D8B0" opacity="0.15" />
+                                <path d="M40 220 C60 180, 100 170, 140 220" stroke="#7C5C32" stroke-width="3"
+                                    fill="none" />
+                            </svg>
+                            <div class="frame-caption">MEDITERRANEAN SEA // 1200 BCE</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section" id="map">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-label center">
+                        <span class="label-line"></span>
+                        ANCIENT CHART
+                        <span class="label-line"></span>
+                    </div>
+                    <h2 class="section-heading">THE ROAD HOME</h2>
+                    <p class="section-paragraph center">
+                        Every island hides a story. Every horizon holds a trial.
+                    </p>
+                </div>
+
+                <div class="map-card">
+                    <div class="map-compass-bg"></div>
+                    <div class="map-header">
+                        <span>MEDITERRANEAN VOYAGE MAP</span>
+                        <span>WAYPOINTS: 11 SECTORS</span>
+                    </div>
+
+                    <div class="map-route-container">
+                        <div class="map-route-desktop">
+                            <svg class="map-svg" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M 50 160 Q 150 40 240 160 T 450 200 T 650 100 T 800 240 T 940 160"
+                                    stroke="#A9823D" stroke-width="3" stroke-dasharray="6 6" fill="none" />
+
+                                <g transform="translate(50, 160)">
+                                    <circle r="8" fill="#C9A45C" /><text y="25" x="-15" fill="#F4EBDD" font-size="11"
+                                        font-family="Cinzel">TROY</text>
+                                </g>
+                                <g transform="translate(140, 90)">
+                                    <circle r="5" fill="#7C5C32" /><text y="-12" x="-20" fill="#B9B09D" font-size="10"
+                                        font-family="Cinzel">ISMARUS</text>
+                                </g>
+                                <g transform="translate(230, 160)">
+                                    <circle r="5" fill="#7C5C32" /><text y="22" x="-30" fill="#B9B09D" font-size="10"
+                                        font-family="Cinzel">LOTUS-EATERS</text>
+                                </g>
+                                <g transform="translate(330, 210)">
+                                    <circle r="6" fill="#A9823D" /><text y="-12" x="-20" fill="#F4EBDD" font-size="10"
+                                        font-family="Cinzel">CYCLOPS</text>
+                                </g>
+                                <g transform="translate(430, 190)">
+                                    <circle r="5" fill="#7C5C32" /><text y="22" x="-15" fill="#B9B09D" font-size="10"
+                                        font-family="Cinzel">AEOLUS</text>
+                                </g>
+                                <g transform="translate(530, 130)">
+                                    <circle r="5" fill="#7C5C32" /><text y="-12" x="-15" fill="#B9B09D" font-size="10"
+                                        font-family="Cinzel">CIRCE</text>
+                                </g>
+                                <g transform="translate(630, 100)">
+                                    <circle r="5" fill="#7C5C32" /><text y="22" x="-30" fill="#B9B09D" font-size="10"
+                                        font-family="Cinzel">UNDERWORLD</text>
+                                </g>
+                                <g transform="translate(720, 160)">
+                                    <circle r="5" fill="#7C5C32" /><text y="-12" x="-15" fill="#B9B09D" font-size="10"
+                                        font-family="Cinzel">SIRENS</text>
+                                </g>
+                                <g transform="translate(800, 240)">
+                                    <circle r="6" fill="#A9823D" /><text y="22" x="-45" fill="#F4EBDD" font-size="10"
+                                        font-family="Cinzel">SCYLLA & CHARYBDIS</text>
+                                </g>
+                                <g transform="translate(880, 200)">
+                                    <circle r="5" fill="#7C5C32" /><text y="-12" x="-20" fill="#B9B09D" font-size="10"
+                                        font-family="Cinzel">CALYPSO</text>
+                                </g>
+                                <g transform="translate(940, 160)">
+                                    <circle r="10" fill="#C9A45C" stroke="#F4EBDD" stroke-width="2" /><text y="-18"
+                                        x="-20" fill="#C9A45C" font-weight="700" font-size="12"
+                                        font-family="Cinzel">ITHACA</text>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div class="map-route-mobile">
+                            <ul class="mobile-route-list">
+                                <li class="route-node active"><span class="node-dot"></span><span class="node-name">01.
+                                        TROY</span></li>
+                                <li class="route-node"><span class="node-dot"></span><span class="node-name">02.
+                                        ISMARUS</span></li>
+                                <li class="route-node"><span class="node-dot"></span><span class="node-name">03.
+                                        LOTUS-EATERS</span></li>
+                                <li class="route-node"><span class="node-dot"></span><span class="node-name">04.
+                                        CYCLOPS</span></li>
+                                <li class="route-node"><span class="node-dot"></span><span class="node-name">05.
+                                        AEOLUS</span></li>
+                                <li class="route-node"><span class="node-dot"></span><span class="node-name">06.
+                                        CIRCE</span></li>
+                                <li class="route-node"><span class="node-dot"></span><span class="node-name">07.
+                                        UNDERWORLD</span></li>
+                                <li class="route-node"><span class="node-dot"></span><span class="node-name">08.
+                                        SIRENS</span></li>
+                                <li class="route-node"><span class="node-dot"></span><span class="node-name">09. SCYLLA
+                                        & CHARYBDIS</span></li>
+                                <li class="route-node"><span class="node-dot"></span><span class="node-name">10.
+                                        CALYPSO</span></li>
+                                <li class="route-node final"><span class="node-dot"></span><span class="node-name">11.
+                                        ITHACA (DESTINATION)</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trials-section" id="trials">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-label center">
+                        <span class="label-line"></span>
+                        MYTHICAL PERILS
+                        <span class="label-line"></span>
+                    </div>
+                    <h2 class="section-heading">THE SEA DOES NOT FORGIVE.</h2>
+                    <p class="section-paragraph center">
+                        Before Ithaca, there were monsters, sorcery, and divine wrath.
+                    </p>
+                </div>
+
+                <div class="trials-grid">
+                    <article class="trial-card">
+                        <div class="card-num">01</div>
+                        <h3 class="card-title">THE LOTUS-EATERS</h3>
+                        <p class="card-desc">An island where forgetfulness becomes a sweet temptation, threatening to
+                            erase all memory of home.</p>
+                        <div class="card-footer-meta">
+                            <span>ISLAND OF OBLIVION</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </article>
+
+                    <article class="trial-card">
+                        <div class="card-num">02</div>
+                        <h3 class="card-title">THE CYCLOPS</h3>
+                        <p class="card-desc">Polyphemus, the one-eyed giant son of Poseidon, traps Odysseus and his men
+                            inside his cavernous lair.</p>
+                        <div class="card-footer-meta">
+                            <span>CAVE OF POLYPHEMUS</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </article>
+
+                    <article class="trial-card">
+                        <div class="card-num">03</div>
+                        <h3 class="card-title">AEOLUS</h3>
+                        <p class="card-desc">Keeper of the winds, whose gift of a sealed leather bag brings Odysseus
+                            within sight of Ithaca before disaster strikes.</p>
+                        <div class="card-footer-meta">
+                            <span>ISLE OF WINDS</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </article>
+
+                    <article class="trial-card">
+                        <div class="card-num">04</div>
+                        <h3 class="card-title">CIRCE</h3>
+                        <p class="card-desc">An enchantress of Aeaea who turns men into swine and delays the voyage home
+                            through potent sorcery.</p>
+                        <div class="card-footer-meta">
+                            <span>AEAEA SORCERY</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </article>
+
+                    <article class="trial-card">
+                        <div class="card-num">05</div>
+                        <h3 class="card-title">THE SIRENS</h3>
+                        <p class="card-desc">Voices so alluring and divine that sailors are drawn helplessly toward
+                            jagged rocks of destruction.</p>
+                        <div class="card-footer-meta">
+                            <span>ENCHANTING VOICES</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </article>
+
+                    <article class="trial-card">
+                        <div class="card-num">06</div>
+                        <h3 class="card-title">SCYLLA & CHARYBDIS</h3>
+                        <p class="card-desc">Between a six-headed cliff monster and a terrifying whirlpool, there is
+                            almost no safe passage.</p>
+                        <div class="card-footer-meta">
+                            <span>STRAIT OF DEATH</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </article>
+
+                    <article class="trial-card">
+                        <div class="card-num">07</div>
+                        <h3 class="card-title">CALYPSO</h3>
+                        <p class="card-desc">An island of immortality and total comfort that becomes a seven-year gilded
+                            prison for the king.</p>
+                        <div class="card-footer-meta">
+                            <span>OGYGIA PRISON</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </article>
+
+                    <article class="trial-card">
+                        <div class="card-num">08</div>
+                        <h3 class="card-title">POSEIDON</h3>
+                        <p class="card-desc">The god of the sea whose unrelenting vengeance unleashes monstrous waves
+                            and storms across the deep.</p>
+                        <div class="card-footer-meta">
+                            <span>DIVINE WRATH</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cyclops-feature-section">
+            <div class="container">
+                <div class="cyclops-card">
+                    <div class="cyclops-eye-glow"></div>
+                    <div class="cyclops-content">
+                        <div class="section-label">
+                            <span class="label-line"></span>
+                            THE ONE-EYED GIANT
+                        </div>
+                        <h2 class="cyclops-title">"NO MAN."</h2>
+                        <p class="cyclops-paragraph">
+                            Trapped inside the cavernous mountain of Polyphemus, strength alone could not breach the
+                            giant stone door. Odysseus survived not through brute power, but through cunning
+                            strategy—naming himself 'No Man' before driving a burning stake into the giant's eye while
+                            he slept.
+                        </p>
+                        <blockquote class="cyclops-quote">
+                            "Strength may win a battle. Cunning may win the war."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sirens-section">
+            <div class="container">
+                <div class="sirens-content text-center">
+                    <div class="section-label center">
+                        <span class="label-line"></span>
+                        THE CALL OF DESTRUCTION
+                        <span class="label-line"></span>
+                    </div>
+                    <h2 class="section-heading">THE SONG OF TEMPTATION</h2>
+                    <p class="section-paragraph center">
+                        The Sirens sang of knowledge, glory, and secret truth, promising what every weary warrior
+                        desired most. Odysseus bound himself to the ship mast with hemp rope, ears unstopped, while his
+                        crew rowed with beeswax in their ears.
+                    </p>
+
+                    <div class="sirens-banner">
+                        <span>HEAR EVERYTHING. FOLLOW NOTHING.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="scylla-section">
+            <div class="container">
+                <div class="scylla-split">
+                    <div class="scylla-side left-side">
+                        <div class="side-badge">LEFT PERIL</div>
+                        <h3>SCYLLA</h3>
+                        <p>The six-headed serpent demon perched on high cliff precipices, devouring sailors from passing
+                            ships.</p>
+                    </div>
+
+                    <div class="scylla-center">
+                        <div class="ship-icon-wrapper">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C9A45C"
+                                stroke-width="2">
+                                <path d="M2 20h20M4 17l2-7h12l2 7M12 3v10" />
+                            </svg>
+                        </div>
+                        <div class="center-tag">NAVIGATING THE NARROW STRAIT</div>
+                    </div>
+
+                    <div class="scylla-side right-side">
+                        <div class="side-badge">RIGHT PERIL</div>
+                        <h3>CHARYBDIS</h3>
+                        <p>The terrifying ocean whirlpool swallowing entire ships three times a day beneath abyssal
+                            currents.</p>
+                    </div>
+                </div>
+
+                <div class="scylla-quote text-center">
+                    <h2 class="section-heading">BETWEEN TWO DEATHS</h2>
+                    <p class="section-paragraph center">
+                        Some journeys offer no safe path. Only the courage to choose one.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cost-section">
+            <div class="container">
+                <div class="cost-card text-center">
+                    <div class="section-label center">
+                        <span class="label-line"></span>
+                        SACRIFICE AT SEA
+                        <span class="label-line"></span>
+                    </div>
+                    <h2 class="section-heading">EVERY MILE HAD A PRICE.</h2>
+
+                    <div class="cost-stats-grid">
+                        <div class="cost-stat">
+                            <span class="stat-big">12 → 1</span>
+                            <span class="stat-lbl">SHIPS FLEET TO LONE VESSEL</span>
+                        </div>
+                        <div class="cost-stat">
+                            <span class="stat-big">600+ → 1</span>
+                            <span class="stat-lbl">WARRIORS TO SOLE SURVIVOR</span>
+                        </div>
+                        <div class="cost-stat">
+                            <span class="stat-big">10 YEARS</span>
+                            <span class="stat-lbl">TO ONE DESTINATION</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="odysseus-section" id="odysseus">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-label center">
+                        <span class="label-line"></span>
+                        THE KING OF ITHACA
+                        <span class="label-line"></span>
+                    </div>
+                    <h2 class="section-heading">THE MAN BEHIND THE MYTH</h2>
+                    <p class="section-paragraph center">
+                        Neither god nor demigod, Odysseus survived through intellect, willpower, and an unyielding
+                        devotion to his homeland.
+                    </p>
+                </div>
+
+                <div class="qualities-grid">
+                    <div class="quality-card">
+                        <div class="quality-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A45C"
+                                stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <h3>CUNNING</h3>
+                        <p>Outsmarting giants, sorceresses, and divine traps through sharp tactical intellect.</p>
+                    </div>
+
+                    <div class="quality-card">
+                        <div class="quality-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A45C"
+                                stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                        </div>
+                        <h3>COURAGE</h3>
+                        <p>Facing monsters and the Underworld without losing resolve in the darkest hour.</p>
+                    </div>
+
+                    <div class="quality-card">
+                        <div class="quality-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A45C"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" />
+                            </svg>
+                        </div>
+                        <h3>PATIENCE</h3>
+                        <p>Enduring ten years of exile, captivity, and loss without abandoning hope.</p>
+                    </div>
+
+                    <div class="quality-card">
+                        <div class="quality-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A45C"
+                                stroke-width="2">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                        </div>
+                        <h3>DETERMINATION</h3>
+                        <p>Refusing immortality on Calypso's island to return to a mortal life in Ithaca.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="storm-section">
+            <div class="container">
+                <div class="storm-card text-center">
+                    <div class="section-label center">
+                        <span class="label-line"></span>
+                        POSEIDON'S WRATH
+                        <span class="label-line"></span>
+                    </div>
+                    <h2 class="storm-heading">ONE LAST STORM.</h2>
+                    <p class="storm-paragraph">
+                        When his raft was shattered to pieces and everything was taken from him in the open sea, the
+                        destination remained clear in his mind.
+                    </p>
+                    <div class="storm-destination">ITHACA</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ithaca-section" id="ithaca">
+            <div class="container">
+                <div class="ithaca-card text-center">
+                    <div class="section-label center">
+                        <span class="label-line"></span>
+                        THE HOMECOMING
+                        <span class="label-line"></span>
+                    </div>
+                    <h2 class="ithaca-heading">ITHACA.</h2>
+                    <h3 class="ithaca-sub">HOME WAS ALWAYS THE DESTINATION.</h3>
+                    <p class="ithaca-paragraph">
+                        After ten years of war in Troy and ten years of wandering across the Mediterranean, Odysseus
+                        treads upon the familiar golden shores of his native kingdom.
+                    </p>
+                    <div class="ithaca-actions">
+                        <a href="#hero" class="btn btn-gold btn-lg">
+                            ARRIVE HOME
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="container">
+                <div class="quote-box text-center">
+                    <div class="greek-pattern-decor"></div>
+                    <blockquote class="epic-quote">
+                        "THE JOURNEY WAS NEVER ONLY ABOUT THE DISTANCE.<br>IT WAS ABOUT HAVING A REASON TO RETURN."
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta-section">
+            <div class="container">
+                <div class="final-cta-content text-center">
+                    <h2 class="section-heading">EVERY HERO HAS A JOURNEY.</h2>
+                    <p class="section-paragraph center">Every journey has a destination.</p>
+                    <div class="cta-btn-wrapper">
+                        <a href="#hero" class="btn btn-gold btn-lg">RETURN TO ITHACA →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="brand-logo footer-logo">
+                        <svg class="logo-icon" width="24" height="24" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 3L2 10L16 17L30 10L16 3Z" stroke="#C9A45C" stroke-width="2"
+                                stroke-linejoin="round" />
+                            <circle cx="16" cy="17" r="3" fill="#A9823D" />
+                        </svg>
+                        <span class="logo-text">ODYSSEY</span>
+                    </a>
+                    <p class="footer-description">
+                        The story of a king, a sea, and the long way home.
+                    </p>
+                </div>
+
+                <div class="footer-links-group">
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Navigation</h4>
+                        <ul class="footer-links">
+                            <li><a href="#hero">Home</a></li>
+                            <li><a href="#journey">The Journey</a></li>
+                            <li><a href="#trials">The Trials</a></li>
+                            <li><a href="#odysseus">The Crew</a></li>
+                            <li><a href="#ithaca">Ithaca</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Epic Tale</h4>
+                        <ul class="footer-links">
+                            <li><span>Homer's Epic Poem</span></li>
+                            <li><span>1200 BCE Mediterranean</span></li>
+                            <li><span>King of Ithaca</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Odyssey Experience. Inspired by Homer's Odyssey.</p>
+                <div class="footer-badge">INTERNSHIP PROJECT 2</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
